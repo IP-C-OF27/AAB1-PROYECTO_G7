@@ -45,10 +45,12 @@ public class PlanificacionAhorro {
                     
                     int seleccion;
                     
-                    System.out.println("Seleccione la categoria de gastos:\n\t1. Alimentacion\n\t2. Transporte"
+                    System.out.println("Seleccione la categoria de gastos:"
+                            + "\n\t1. Alimentacion\n\t2. Transporte"
                             + "\n\t3. Educacion\n\t4. Otros Gastos");
                     seleccion = tcl.nextInt();
-                    if (seleccion == 1 || seleccion == 2 || seleccion == 3 || seleccion == 4) {
+                    if (seleccion == 1 || seleccion == 2 || seleccion == 3 || 
+                            seleccion == 4) {
                         System.out.print("Ingrese dinero utilizado: ");
                     }
                 }
