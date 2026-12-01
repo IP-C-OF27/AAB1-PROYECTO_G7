@@ -22,7 +22,7 @@ public class PlanificacionAhorro {
         gTransporte = 0;
         gEducacion = 0;
         gOtros = 0;
-        while (valid = false ) {
+        while (valid == false ) {
             System.out.println("Establezca su meta de Ahorro mensual: ");
             metaAhorro = tcl.nextDouble();
             if (metaAhorro > 0)
@@ -30,7 +30,7 @@ public class PlanificacionAhorro {
             else 
                 System.out.println("RESPUESTA NO VÁLIDA");                
         }
-        while (valid = true) {
+        while (valid == true) {
             ingreso = 0;
             gasto = 0;
             System.out.println("Desea registrar ingresos o gastos? (I/G): ");
@@ -85,7 +85,7 @@ public class PlanificacionAhorro {
                     }
                     else 
                         System.out.println("Respuesta no valida");
-                    if (ingreso > 0 || gasto >0 ) {
+                    if (ingreso > 0 || gasto > 0) {
                         System.out.println("Ingresos hasta el momento: "+ ingresosTotales);
                         System.out.println("Gastos hasta el momento: "+ gastosTotales);
                     }
