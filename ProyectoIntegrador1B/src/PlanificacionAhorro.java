@@ -81,6 +81,32 @@ public class PlanificacionAhorro {
                     }
                     else 
                         System.out.println("Respuesta no valida");
+                    if (ingreso > 0 || gasto >0 ){
+                        System.out.println("Ingresos hasta el momento: "+ ingresoTotal);
+                        System.out.println("Gastos hasta el momento: "+ gastoTotal);
+                    }
+                    else{
+                        System.out.println("Respuesta no válida.");
+                     }
+                    movimiento = false;
+                    while (movimiento = false){
+                        System.out.println("Desea registrar otro movimiento? (S/N)");
+                        respuesta = tcl.next().charAt(0);
+                        if (respuesta = 's'|| respuesta = 'S') {
+                            valid = true;
+                            movimento = true;
+                        }
+                        else{
+                            if (respuesta = 'n'|| respuesta = 'N'){
+                                valid = false;
+                                movimiento = true;
+                            }
+                            else{
+                                System.out.println("Respuesta no válida");
+                                     }
+                                     }
+             }
+    }
                 }
             }        
         }
