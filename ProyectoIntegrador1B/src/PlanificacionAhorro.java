@@ -52,7 +52,35 @@ public class PlanificacionAhorro {
                     if (seleccion == 1 || seleccion == 2 || seleccion == 3 || 
                             seleccion == 4) {
                         System.out.print("Ingrese dinero utilizado: ");
+                        switch (seleccion) 
+                        {
+                            case 1:
+                                gasto = tcl.nextDouble();
+                                if (gasto > 0)
+                                    cont += 1;
+                                gAlimentacion += gasto;
+                            case 2: 
+                                gasto = tcl.nextDouble();
+                                if (gasto > 0)
+                                    cont += 1;
+                                gTransporte += gasto;
+                            case 3: 
+                                gasto = tcl.nextDouble();
+                                if (gasto > 0)
+                                    cont += 1;
+                                gEducacion += gasto;      
+                            case 4: 
+                                gasto = tcl.nextDouble();
+                                if (gasto > 0)
+                                    cont += 1;
+                                gOtros += gasto;
+                                break;
+                            default:
+                                System.out.println("Opcion no valida");
+                        }
                     }
+                    else 
+                        System.out.println("Respuesta no valida");
                 }
             }        
         }
