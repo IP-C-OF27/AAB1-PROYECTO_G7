@@ -60,7 +60,7 @@ public class PlanificacionAhorro {
                     
                     if (seleccion == 1 || seleccion == 2 || seleccion == 3 || 
                             seleccion == 4) {
-                        System.out.print("Ingrese dinero utilizado: ");
+                        System.out.print("Ingrese dinero utilizado:$ ");
                         //poner aca leer o quitar tablatura
                     }
                         switch (seleccion) 
@@ -70,24 +70,28 @@ public class PlanificacionAhorro {
                                 if (gasto > 0) {
                                     cont++;
                                     gAlimentacion += gasto;
+                                    break;
                                 }
                             case 2: 
                                 gasto = tcl.nextDouble();
                                 if (gasto > 0) {
                                     cont++;
                                     gTransporte += gasto;
+                                    break;
                                 }
                             case 3: 
                                 gasto = tcl.nextDouble();
                                 if (gasto > 0) {
                                     cont++;
                                     gEducacion += gasto;  
+                                    break;
                                 }
                             case 4: 
                                 gasto = tcl.nextDouble();
                                 if (gasto > 0) {
                                     cont++;
                                     gOtros += gasto;
+                                    break;
                                 }
                                 break;
                             default:
