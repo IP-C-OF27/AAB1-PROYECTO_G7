@@ -9,24 +9,28 @@ public class PlanificacionAhorro {
         Scanner tcl = new Scanner(System.in);
         
         double metaAhorro, ingreso, ingresosTotales, gasto, gastosTotales, 
-                gAlimentacion, gTransporte, gEducacion,gOtros,porcentaje,
+                gAlimentacion, gTransporte, gEducacion, gOtros, porcentaje, 
                 ahorroDisponible;
         int cont;
         char respuesta;
-        boolean valid,movimiento;
+        boolean valid, movimiento;
         valid = false;
         cont = 0;
         ingresosTotales = 0;
-        while (valid = false ){
+        gastosTotales = 0;
+        gAlimentacion = 0;
+        gTransporte = 0;
+        gEducacion = 0;
+        gOtros = 0;
+        while (valid = false ) {
             System.out.println("Establezca su meta de Ahorro mensual: ");
             metaAhorro = tcl.nextDouble();
             if (metaAhorro > 0)
                 valid = true;
-            else {
-                System.out.println("RESPUESTA NO VÁLIDA");
-            }                
+            else 
+                System.out.println("RESPUESTA NO VÁLIDA");                
         }
-        while (valid = true){
+        while (valid = true) {
             ingreso = 0;
             gasto = 0;
             System.out.println("Desea registrar ingresos o gastos? (I/G): ");
@@ -81,36 +85,32 @@ public class PlanificacionAhorro {
                     }
                     else 
                         System.out.println("Respuesta no valida");
-                    if (ingreso > 0 || gasto >0 ){
-                        System.out.println("Ingresos hasta el momento: "+ ingresoTotal);
-                        System.out.println("Gastos hasta el momento: "+ gastoTotal);
+                    if (ingreso > 0 || gasto >0 ) {
+                        System.out.println("Ingresos hasta el momento: "+ ingresosTotales);
+                        System.out.println("Gastos hasta el momento: "+ gastosTotales);
                     }
-                    else{
+                    else
                         System.out.println("Respuesta no válida.");
-                     }
+                    
                     movimiento = false;
-                    while (movimiento = false){
+                    while (movimiento == false){
                         System.out.println("Desea registrar otro movimiento? (S/N)");
                         respuesta = tcl.next().charAt(0);
-                        if (respuesta = 's'|| respuesta = 'S') {
+                        if (respuesta == 's'|| respuesta == 'S') {
                             valid = true;
-                            movimento = true;
+                            movimiento = true;
                         }
-                        else{
-                            if (respuesta = 'n'|| respuesta = 'N'){
+                        else {
+                            if (respuesta == 'n'|| respuesta == 'N') {
                                 valid = false;
                                 movimiento = true;
                             }
-                            else{
+                            else 
                                 System.out.println("Respuesta no válida");
-                                     }
-                                     }
-             }
-    }
+                        }
+                    }
                 }
-            }        
-        }
-            
-        
+            }
+        }        
     }
 }
