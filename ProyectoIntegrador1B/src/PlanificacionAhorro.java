@@ -130,7 +130,17 @@ public class PlanificacionAhorro {
            {
                System.out.println("NOTA: NO SE HAN REGISTRADO VALORES DE "
                        + "INGRESOS ECONÓMICOS.");
-                        }
+                        }  
+        System.out.println("Movimientos Economicos Realizados: "+ cont);
+        System.out.println("Total de Ingresos: " + ingresosTotales);
+        System.out.println("Total de Gastos: " + gastosTotales);
+        System.out.println("Total de gastos por categoria");
+        System.out.println("- Alimentación: "+ gAlimentacion);
+        System.out.println("- Transporte: "+ gTransporte);
+        System.out.println("- Educación: " + gEducacion);
+        System.out.println("- Otros: "+gOtros);
+        System.out.println("Balance Economico final:"+ balance);
+        
                     }
                 }
             }
