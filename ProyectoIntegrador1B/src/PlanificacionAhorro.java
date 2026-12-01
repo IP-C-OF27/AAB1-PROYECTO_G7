@@ -11,11 +11,12 @@ public class PlanificacionAhorro {
         double metaAhorro, ingreso, ingresosTotales, gasto, gastosTotales, 
                 gAlimentacion, gTransporte, gEducacion,gOtros,porcentaje,
                 ahorroDisponible;
-        int i;
+        int cont;
         char respuesta;
         boolean valid,movimiento;
         valid = false;
-        i=0;
+        cont = 0;
+        ingresosTotales = 0;
         while (valid = false ){
             System.out.println("Establezca su meta de Ahorro mensual: ");
             metaAhorro = tcl.nextDouble();
@@ -30,7 +31,28 @@ public class PlanificacionAhorro {
             gasto = 0;
             System.out.println("Desea registrar ingresos o gastos? (I/G): ");
             respuesta = tcl.next().charAt(0);
+            
+            if (respuesta == 'i' || respuesta == 'I') {
+                System.out.print("Ingrese dinero recibido: $");
+                ingreso = tcl.nextDouble();
+                if (ingreso > 0) {
+                    cont++;
+                    ingresosTotales += ingreso;
+                }
+            }
+            else {
+                if (respuesta == 'g' || respuesta == 'G') {
                     
+                    int seleccion;
+                    
+                    System.out.println("Seleccione la categoria de gastos:\n\t1. Alimentacion\n\t2. Transporte"
+                            + "\n\t3. Educacion\n\t4. Otros Gastos");
+                    seleccion = tcl.nextInt();
+                    if (seleccion == 1 || seleccion == 2 || seleccion == 3 || seleccion == 4) {
+                        System.out.print("Ingrese dinero utilizado: ");
+                    }
+                }
+            }        
         }
             
         
