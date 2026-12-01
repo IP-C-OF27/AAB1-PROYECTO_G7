@@ -61,7 +61,7 @@ public class PlanificacionAhorro {
                     
                     if (seleccion == 1 || seleccion == 2 || seleccion == 3 || 
                             seleccion == 4) {
-                        System.out.print("Ingrese dinero utilizado: $");
+                        System.out.print("Ingrese dinero utilizado:$ ");
                         //poner aca leer o quitar tablatura
                         gasto = tcl.nextDouble();
                     }
