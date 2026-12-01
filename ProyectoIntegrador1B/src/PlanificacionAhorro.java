@@ -12,7 +12,7 @@ public class PlanificacionAhorro {
                 gAlimentacion, gTransporte, gEducacion,gOtros,porcentaje,
                 ahorroDisponible;
         int i;
-        String respuesta;
+        char respuesta;
         boolean valid,movimiento;
         valid = false;
         i=0;
@@ -29,6 +29,7 @@ public class PlanificacionAhorro {
             ingreso = 0;
             gasto = 0;
             System.out.println("Desea registrar ingresos o gastos? (I/G): ");
+            respuesta = tcl.next().charAt(0);
                     
         }
             
