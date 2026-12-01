@@ -10,7 +10,7 @@ public class PlanificacionAhorro {
         
         double metaAhorro, ingreso, ingresosTotales, gasto, gastosTotales, 
                 gAlimentacion, gTransporte, gEducacion, gOtros, porcentaje, 
-                ahorroDisponible;
+                ahorroDisponible, balance, diferencia;
         int cont;
         char respuesta;
         boolean valid, movimiento;
@@ -22,6 +22,8 @@ public class PlanificacionAhorro {
         gTransporte = 0;
         gEducacion = 0;
         gOtros = 0;
+        metaAhorro = 0;
+        balance = 0;
         while (valid == false ) {
             System.out.println("Establezca su meta de Ahorro mensual: ");
             metaAhorro = tcl.nextDouble();
@@ -107,6 +109,27 @@ public class PlanificacionAhorro {
                             }
                             else 
                                 System.out.println("Respuesta no válida");
+        if (cont > 0)
+           balance = ingresosTotales - gastosTotales;
+           if (balance >= 0)
+           {
+               ahorroDisponible = balance;
+           }
+           else
+           {
+               ahorroDisponible = 0;
+           }
+           if (ingresosTotales > 0)
+           {
+               porcentaje = (gastosTotales / ingresosTotales) * 100;
+           diferencia = ahorroDisponible - metaAhorro;
+           System.out.println("----------- Resumen de Planificación de "
+                   + "ahorro -----------");
+           }
+           if (ingresosTotales <= 0)
+           {
+               System.out.println("NOTA: NO SE HAN REGISTRADO VALORES DE "
+                       + "INGRESOS ECONÓMICOS.");
                         }
                     }
                 }
