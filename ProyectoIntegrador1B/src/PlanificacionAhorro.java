@@ -4,6 +4,7 @@ import java.util.Scanner;
  *
  * @author Kenny Gualán, Santiago Sanchez, Tamara Fernández
  */
+
 public class PlanificacionAhorro {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
@@ -27,13 +28,13 @@ public class PlanificacionAhorro {
         porcentaje = 0;
         
         while (valid == false ) {
-            System.out.println("Establezca su meta de Ahorro mensual: ");
+            System.out.print("Establezca su meta de Ahorro mensual: $");
             metaAhorro = tcl.nextDouble();
             
             if (metaAhorro > 0)
                 valid = true;
             else 
-                System.out.println("RESPUESTA NO VÁLIDA");                
+                System.out.println("RESPUESTA NO VALIDA");                
         }
         while (valid == true) {
             ingreso = 0;
@@ -60,51 +61,50 @@ public class PlanificacionAhorro {
                     
                     if (seleccion == 1 || seleccion == 2 || seleccion == 3 || 
                             seleccion == 4) {
-                        System.out.print("Ingrese dinero utilizado: ");
+                        System.out.print("Ingrese dinero utilizado: $");
                         //poner aca leer o quitar tablatura
+                        gasto = tcl.nextDouble();
                     }
-                        switch (seleccion) 
-                        {
-                            case 1:
-                                gasto = tcl.nextDouble();
-                                if (gasto > 0) {
-                                    cont++;
-                                    gAlimentacion += gasto;
-                                }
-                            case 2: 
-                                gasto = tcl.nextDouble();
-                                if (gasto > 0) {
-                                    cont++;
-                                    gTransporte += gasto;
-                                }
-                            case 3: 
-                                gasto = tcl.nextDouble();
-                                if (gasto > 0) {
-                                    cont++;
-                                    gEducacion += gasto;  
-                                }
-                            case 4: 
-                                gasto = tcl.nextDouble();
-                                if (gasto > 0) {
-                                    cont++;
-                                    gOtros += gasto;
-                                }
-                                break;
-                            default:
-                                System.out.println("Opcion no valida");
-                        }
+                    switch (seleccion) {
+                        case 1:
+                            if (gasto > 0) {
+                                cont++;
+                                gAlimentacion += gasto;
+                            }
+                            break;
+                        case 2:
+                            if (gasto > 0) {
+                                cont++;
+                                gTransporte += gasto;
+                            }
+                            break;
+                        case 3:
+                            if (gasto > 0) {
+                                cont++;
+                                gEducacion += gasto;  
+                            }
+                            break;
+                        case 4:
+                            if (gasto > 0) {
+                                cont++;
+                                gOtros += gasto;
+                            }
+                            break;
+                        default:
+                            System.out.println("Opcion no valida");
+                    }
+                    gastosTotales = gAlimentacion + gTransporte + gEducacion + gOtros;
                 }
                 else 
                     System.out.println("Respuesta no valida");
-            }
-            gastosTotales = gAlimentacion + gTransporte + gEducacion + gOtros;
-                
+            }                
             if (ingreso > 0 || gasto > 0) {
                 System.out.println("Ingresos hasta el momento: "+ ingresosTotales);
                 System.out.println("Gastos hasta el momento: "+ gastosTotales);
             }
-            else
+            else {
                 System.out.println("Respuesta no válida.");
+            }
                     
             movimiento = false;
             while (movimiento == false) {
