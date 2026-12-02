@@ -11,7 +11,8 @@ public class PlanificacionAhorro {
         
         double metaAhorro, ingreso, ingresosTotales, gasto, gastosTotales, 
                 gAlimentacion, gTransporte, gEducacion, gOtros, 
-                ahorroDisponible, balance, porcentaje, diferencia, mensajeMotivacion;
+                ahorroDisponible, balance, porcentaje, diferencia, 
+                mensajeMotivacion;
         int cont, seleccion;
         char respuesta;
         boolean valid, movimiento;
@@ -92,28 +93,37 @@ public class PlanificacionAhorro {
                         default:
                             System.out.println("Opcion no valida");
                     }
-                    gastosTotales = gAlimentacion + gTransporte + gEducacion + gOtros;
+                    gastosTotales = gAlimentacion + gTransporte + gEducacion + 
+                            gOtros;
                 }
                 else 
                     System.out.println("Respuesta no valida");
             }                
             if (ingreso > 0 || gasto > 0) {
-                System.out.println("\nIngresos hasta el momento: "+ ingresosTotales);
+                System.out.println("\nIngresos hasta el momento: "+ 
+                        ingresosTotales);
                 System.out.println("Gastos hasta el momento: "+ gastosTotales);
-                System.out.println("\n---------------------------------------------------------------------");
+                System.out.println("\n---------------------------------------"
+                        + "------------------------------");
                 
-                mensajeMotivacion = metaAhorro - (ingresosTotales - gastosTotales);
+                mensajeMotivacion = metaAhorro - (ingresosTotales - 
+                        gastosTotales);
                 if (mensajeMotivacion == 0)
-                    System.out.println("Haz alcanzado tu meta de ahorro! Aun asi, sigue ahorrando.");
+                    System.out.println("Haz alcanzado tu meta de ahorro! Aun "
+                            + "asi, sigue ahorrando.");
                 else {
                     if (mensajeMotivacion < 0) {
                         mensajeMotivacion *= (-1);
-                        System.out.println("Wow! Superaste tu meta de ahorro por $" + mensajeMotivacion); 
+                        System.out.println("Wow! Superaste tu meta de ahorro "
+                                + "por $" + mensajeMotivacion); 
                     }
                     else
-                        System.out.println("Te faltan $" + mensajeMotivacion + " para llegar a tu meta de ahorro. Pronto lo lograras!");
+                        System.out.println("Te faltan $" + mensajeMotivacion + 
+                                " para llegar a tu meta de ahorro. Pronto lo "
+                                        + "lograras!");
                 }
-                System.out.println("---------------------------------------------------------------------\n");
+                System.out.println("-------------------------------------------"
+                        + "--------------------------\n");
             }
                     
             movimiento = false;
@@ -150,23 +160,30 @@ public class PlanificacionAhorro {
                     + "ahorro -----------");
             
             if (ingresosTotales <= 0)
-               System.out.println("\nNOTA: NO SE HAN REGISTRADO VALORES DE INGRESOS ECONÓMICOS.");
+               System.out.println("\nNOTA: NO SE HAN REGISTRADO VALORES DE "
+                       + "INGRESOS ECONÓMICOS.");
             
             System.out.println("Movimientos Economicos Realizados: "+ cont);
-            System.out.println("\nTotal de Ingresos:                    $" + ingresosTotales);
-            System.out.println("Total de Gastos:                      $" + gastosTotales);
+            System.out.println("\nTotal de Ingresos:                    $" +
+                    ingresosTotales);
+            System.out.println("Total de Gastos:                      $" + 
+                    gastosTotales);
             System.out.println("\nTotal de gastos por categoria");
             System.out.println("- Alimentacion:  $"+ gAlimentacion);
             System.out.println("- Transporte:    $"+ gTransporte);
             System.out.println("- Educacion:     $" + gEducacion);
             System.out.println("- Otros:         $"+ gOtros);
-            System.out.println("\nBalance Economico final:              $"+ balance);
+            System.out.println("\nBalance Economico final:              $"+ 
+                    balance);
             
             if (ingresosTotales > 0) 
-                System.out.printf("\nPorcentaje de ingresos utilizado en gastos:    %.2f%%\n", porcentaje);
+                System.out.printf("\nPorcentaje de ingresos utilizado en "
+                        + "gastos:    %.2f%%\n", porcentaje);
         
-            System.out.println("Dinero disponible para el ahorro:               $" + ahorroDisponible);
-            System.out.println("\nDiferencia entre el ahorro disponible y la meta establecida: " + diferencia);
+            System.out.println("Dinero disponible para el ahorro:            "
+                    + "   $" + ahorroDisponible);
+            System.out.println("\nDiferencia entre el ahorro disponible y la "
+                    + "meta establecida: " + diferencia);
             
             if (ahorroDisponible >= metaAhorro) 
                 System.out.println("Meta alcanzada!");
@@ -174,6 +191,7 @@ public class PlanificacionAhorro {
                 System.out.println("Meta no alcanzada");
         }
         else 
-            System.out.println("FIN DEL PROGRAMA: No se han realizado movimientos economicos.");        
+            System.out.println("FIN DEL PROGRAMA: No se han realizado "
+                    + "movimientos economicos.");        
     }
 }
