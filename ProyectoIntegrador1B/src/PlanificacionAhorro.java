@@ -11,7 +11,7 @@ public class PlanificacionAhorro {
         
         double metaAhorro, ingreso, ingresosTotales, gasto, gastosTotales, 
                 gAlimentacion, gTransporte, gEducacion, gOtros, 
-                ahorroDisponible, balance, porcentaje, diferencia;
+                ahorroDisponible, balance, porcentaje, diferencia, mensajeMotivacion;
         int cont, seleccion;
         char respuesta;
         boolean valid, movimiento;
@@ -100,6 +100,20 @@ public class PlanificacionAhorro {
             if (ingreso > 0 || gasto > 0) {
                 System.out.println("Ingresos hasta el momento: "+ ingresosTotales);
                 System.out.println("Gastos hasta el momento: "+ gastosTotales);
+                
+                mensajeMotivacion = metaAhorro - (ingresosTotales - gastosTotales);
+                if (mensajeMotivacion == 0)
+                    System.out.println("Haz alcanzado tu meta de ahorro! Aun asi, "
+                            + "sigue ahorrando.");
+                else
+                    if (mensajeMotivacion < 0) {
+                        mensajeMotivacion *= (-1);
+                        System.out.println("Wow! Superaste tu meta de ahorro por $" 
+                                + mensajeMotivacion); 
+                    }
+                    else
+                        System.out.println("Te faltan $" + mensajeMotivacion + 
+                                " para llegar a tu meta de ahorro. Pronto lo lograras!");
             }
                     
             movimiento = false;
@@ -136,11 +150,12 @@ public class PlanificacionAhorro {
                     + "ahorro -----------");
             
             if (ingresosTotales <= 0)
-               System.out.println("NOTA: NO SE HAN REGISTRADO VALORES DE "
+               System.out.println("\nNOTA: NO SE HAN REGISTRADO VALORES DE "
                        + "INGRESOS ECONÓMICOS.");
             
             System.out.println("Movimientos Economicos Realizados: "+ cont);
-            System.out.println("Total de Ingresos: $" + ingresosTotales);
+            System.out.println("----------------------------------------------------------"
+                    + "\nTotal de Ingresos: $" + ingresosTotales);
             System.out.println("Total de Gastos: $" + gastosTotales);
             System.out.println("Total de gastos por categoria");
             System.out.println("- Alimentacion: $"+ gAlimentacion);
