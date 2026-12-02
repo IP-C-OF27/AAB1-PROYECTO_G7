@@ -98,22 +98,22 @@ public class PlanificacionAhorro {
                     System.out.println("Respuesta no valida");
             }                
             if (ingreso > 0 || gasto > 0) {
-                System.out.println("Ingresos hasta el momento: "+ ingresosTotales);
+                System.out.println("\nIngresos hasta el momento: "+ ingresosTotales);
                 System.out.println("Gastos hasta el momento: "+ gastosTotales);
+                System.out.println("\n---------------------------------------------------------------------");
                 
                 mensajeMotivacion = metaAhorro - (ingresosTotales - gastosTotales);
                 if (mensajeMotivacion == 0)
-                    System.out.println("Haz alcanzado tu meta de ahorro! Aun asi, "
-                            + "sigue ahorrando.");
-                else
+                    System.out.println("Haz alcanzado tu meta de ahorro! Aun asi, sigue ahorrando.");
+                else {
                     if (mensajeMotivacion < 0) {
                         mensajeMotivacion *= (-1);
-                        System.out.println("Wow! Superaste tu meta de ahorro por $" 
-                                + mensajeMotivacion); 
+                        System.out.println("Wow! Superaste tu meta de ahorro por $" + mensajeMotivacion); 
                     }
                     else
-                        System.out.println("Te faltan $" + mensajeMotivacion + 
-                                " para llegar a tu meta de ahorro. Pronto lo lograras!");
+                        System.out.println("Te faltan $" + mensajeMotivacion + " para llegar a tu meta de ahorro. Pronto lo lograras!");
+                }
+                System.out.println("---------------------------------------------------------------------\n");
             }
                     
             movimiento = false;
@@ -150,25 +150,23 @@ public class PlanificacionAhorro {
                     + "ahorro -----------");
             
             if (ingresosTotales <= 0)
-               System.out.println("\nNOTA: NO SE HAN REGISTRADO VALORES DE "
-                       + "INGRESOS ECONÓMICOS.");
+               System.out.println("\nNOTA: NO SE HAN REGISTRADO VALORES DE INGRESOS ECONÓMICOS.");
             
             System.out.println("Movimientos Economicos Realizados: "+ cont);
-            System.out.println("----------------------------------------------------------"
-                    + "\nTotal de Ingresos: $" + ingresosTotales);
-            System.out.println("Total de Gastos: $" + gastosTotales);
-            System.out.println("Total de gastos por categoria");
-            System.out.println("- Alimentacion: $"+ gAlimentacion);
-            System.out.println("- Transporte: $"+ gTransporte);
-            System.out.println("- Educacion: $" + gEducacion);
-            System.out.println("- Otros: $"+ gOtros);
-            System.out.println("Balance Economico final: $"+ balance);
+            System.out.println("\nTotal de Ingresos:                    $" + ingresosTotales);
+            System.out.println("Total de Gastos:                      $" + gastosTotales);
+            System.out.println("\nTotal de gastos por categoria");
+            System.out.println("- Alimentacion:  $"+ gAlimentacion);
+            System.out.println("- Transporte:    $"+ gTransporte);
+            System.out.println("- Educacion:     $" + gEducacion);
+            System.out.println("- Otros:         $"+ gOtros);
+            System.out.println("\nBalance Economico final:              $"+ balance);
             
             if (ingresosTotales > 0) 
-                System.out.printf("Porcentaje de ingresos utilizado en gastos: %.2f%%\n", porcentaje);
+                System.out.printf("\nPorcentaje de ingresos utilizado en gastos:    %.2f%%\n", porcentaje);
         
-            System.out.println("Dinero disponible para el ahorro: $" + ahorroDisponible);
-            System.out.println("Diferencia entre el ahorro disponible y la meta establecida: " + diferencia);
+            System.out.println("Dinero disponible para el ahorro:               $" + ahorroDisponible);
+            System.out.println("\nDiferencia entre el ahorro disponible y la meta establecida: " + diferencia);
             
             if (ahorroDisponible >= metaAhorro) 
                 System.out.println("Meta alcanzada!");
