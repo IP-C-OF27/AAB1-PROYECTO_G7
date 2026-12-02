@@ -61,8 +61,7 @@ public class PlanificacionAhorro {
                     
                     if (seleccion == 1 || seleccion == 2 || seleccion == 3 || 
                             seleccion == 4) {
-                        System.out.print("Ingrese dinero utilizado:$ ");
-                        //poner aca leer o quitar tablatura
+                        System.out.print("Ingrese dinero utilizado: $");
                         gasto = tcl.nextDouble();
                     }
                     switch (seleccion) {
@@ -102,9 +101,6 @@ public class PlanificacionAhorro {
                 System.out.println("Ingresos hasta el momento: "+ ingresosTotales);
                 System.out.println("Gastos hasta el momento: "+ gastosTotales);
             }
-            else {
-                System.out.println("Respuesta no válida.");
-            }
                     
             movimiento = false;
             while (movimiento == false) {
@@ -121,7 +117,7 @@ public class PlanificacionAhorro {
                         movimiento = true;
                     }
                     else 
-                        System.out.println("Respuesta no válida");
+                        System.out.println("Respuesta no valida");
                 }
             }
         }
@@ -136,7 +132,7 @@ public class PlanificacionAhorro {
                 porcentaje = (gastosTotales / ingresosTotales) * 100;
             
             diferencia = ahorroDisponible - metaAhorro;
-            System.out.println("----------- Resumen de Planificación de "
+            System.out.println("----------- Resumen de Planificacion de "
                     + "ahorro -----------");
             
             if (ingresosTotales <= 0)
@@ -144,20 +140,19 @@ public class PlanificacionAhorro {
                        + "INGRESOS ECONÓMICOS.");
             
             System.out.println("Movimientos Economicos Realizados: "+ cont);
-            System.out.println("Total de Ingresos: " + ingresosTotales);
-            System.out.println("Total de Gastos: " + gastosTotales);
+            System.out.println("Total de Ingresos: $" + ingresosTotales);
+            System.out.println("Total de Gastos: $" + gastosTotales);
             System.out.println("Total de gastos por categoria");
-            System.out.println("- Alimentacion: "+ gAlimentacion);
-            System.out.println("- Transporte: "+ gTransporte);
-            System.out.println("- Educación: " + gEducacion);
-            System.out.println("- Otros: "+ gOtros);
-            System.out.println("Balance Economico final:"+ balance);
+            System.out.println("- Alimentacion: $"+ gAlimentacion);
+            System.out.println("- Transporte: $"+ gTransporte);
+            System.out.println("- Educacion: $" + gEducacion);
+            System.out.println("- Otros: $"+ gOtros);
+            System.out.println("Balance Economico final: $"+ balance);
             
             if (ingresosTotales > 0) 
-                System.out.println("Porcentaje de ingresos utilizado en gastos: " 
-                        + porcentaje + "%");
+                System.out.printf("Porcentaje de ingresos utilizado en gastos: %.2f%%\n", porcentaje);
         
-            System.out.println("Dinero disponible para el ahorro: " + ahorroDisponible);
+            System.out.println("Dinero disponible para el ahorro: $" + ahorroDisponible);
             System.out.println("Diferencia entre el ahorro disponible y la meta establecida: " + diferencia);
             
             if (ahorroDisponible >= metaAhorro) 
