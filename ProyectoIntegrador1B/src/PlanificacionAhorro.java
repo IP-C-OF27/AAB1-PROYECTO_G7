@@ -195,3 +195,59 @@ public class PlanificacionAhorro {
                     + "movimientos economicos.");        
     }
 }
+/**Evidencia de run:
+ *run:
+Establezca su meta de Ahorro mensual: $50
+Desea registrar ingresos o gastos? (I/G): 
+i
+Ingrese dinero recibido: $100
+
+Ingresos hasta el momento: 100.0
+Gastos hasta el momento: 0.0
+
+---------------------------------------------------------------------
+Wow! Superaste tu meta de ahorro por $50.0
+---------------------------------------------------------------------
+
+Desea registrar otro movimiento? (S/N)
+s
+Desea registrar ingresos o gastos? (I/G): 
+g
+Seleccione la categoria de gastos:
+	1. Alimentacion
+	2. Transporte
+	3. Educacion
+	4. Otros Gastos
+2
+Ingrese dinero utilizado: $15
+
+Ingresos hasta el momento: 100.0
+Gastos hasta el momento: 15.0
+
+---------------------------------------------------------------------
+Wow! Superaste tu meta de ahorro por $35.0
+---------------------------------------------------------------------
+
+Desea registrar otro movimiento? (S/N)
+n
+----------- Resumen de Planificacion de ahorro -----------
+Movimientos Economicos Realizados: 2
+
+Total de Ingresos:                    $100.0
+Total de Gastos:                      $15.0
+
+Total de gastos por categoria
+- Alimentacion:  $0.0
+- Transporte:    $15.0
+- Educacion:     $0.0
+- Otros:         $0.0
+
+Balance Economico final:              $85.0
+
+Porcentaje de ingresos utilizado en gastos:    15,00%
+Dinero disponible para el ahorro:               $85.0
+
+Diferencia entre el ahorro disponible y la meta establecida: 35.0
+Meta alcanzada!
+BUILD SUCCESSFUL (total time: 3 minutes 23 seconds)
+ */
